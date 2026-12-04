@@ -1,0 +1,33 @@
+total 68
+drwxr-x--- 12 prakriti_jain prakriti_jain 4096 Dec  4 17:18 .
+drwxr-xr-x  3 root          root          4096 Oct 29 05:22 ..
+-rw-r--r--  1 prakriti_jain prakriti_jain    0 Nov  5 05:01 .MID
+-rw-------  1 prakriti_jain prakriti_jain 3381 Dec  4 17:14 .bash_history
+-rw-r--r--  1 prakriti_jain prakriti_jain  220 Oct 29 05:22 .bash_logout
+-rw-r--r--  1 prakriti_jain prakriti_jain 3771 Oct 29 05:22 .bashrc
+drwxr-x---  4 prakriti_jain prakriti_jain 4096 Oct 29 05:24 .cache
+drwxr-x---  3 prakriti_jain prakriti_jain 4096 Oct 29 05:24 .config
+-rw-r--r--  1 prakriti_jain prakriti_jain   65 Dec  4 16:54 .gitconfig
+drwxr-xr-x  2 prakriti_jain prakriti_jain 4096 Oct 29 05:24 .landscape
+drwx------  3 prakriti_jain prakriti_jain 4096 Dec  4 17:18 .local
+-rw-r--r--  1 prakriti_jain prakriti_jain    0 Dec  4 15:26 .motd_shown
+-rw-r--r--  1 prakriti_jain prakriti_jain  807 Oct 29 05:22 .profile
+drwxr-xr-x  2 prakriti_jain prakriti_jain 4096 Nov  5 05:04 1st
+drwxr-xr-x  8 prakriti_jain prakriti_jain 4096 Dec  4 18:00 DeveloperPortfolio
+drwxr-xr-x  2 prakriti_jain prakriti_jain 4096 Nov  5 05:00 MID
+drwxr-xr-x  2 prakriti_jain prakriti_jain 4096 Nov  5 05:00 TERM
+drwxr-xr-x  3 prakriti_jain prakriti_jain 4096 Nov 13 03:56 cse103_lab
+drwxr-xr-x  2 prakriti_jain prakriti_jain 4096 Nov  5 05:04 file
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24272 15348 ?        Ss   17:15   0:00 /sbin/init
+root           2  0.0  0.0   3180  2208 hvc0     Sl+  17:15   0:00 /init
+root           6  0.0  0.0   3180  2044 hvc0     Sl+  17:15   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          46  0.0  0.2  50404 16792 ?        S<s  17:15   0:00 /usr/lib/systemd/systemd-journald
+systemd+      78  0.0  0.1  22416 14504 ?        Ss   17:15   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  35456 12412 ?        Ss   17:15   0:02 /usr/lib/systemd/systemd-udevd
+root         120  0.0  0.0   2888  1948 ?        Ss   17:15   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         126  0.0  0.0   4472  3092 ?        Ss   17:15   0:00 /usr/sbin/cron -f -P
+message+     132  0.0  0.0   8824  5344 ?        Ss   17:15   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       554Mi       6.9Gi       3.5Mi       262Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
