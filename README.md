@@ -38,3 +38,8 @@ Prakriti Jain
 ## Links
 - GitHub: https://github.com/prakritigjain24-ai
 - - LinkedIn: https://www.linkedin.com/in/prakriti-jain-01764a3b9/
+## My Portfolio & Career Resources
+
+- 🌐 [Visit My Live Portfolio Website](https://prakritigjain24-ai.github.io/DeveloperPortfolio/)
+- 📚 [View My Learning Roadmap](Portfolio/learning_roadmap.md)
+- 📄 [View My Resume](Portfolio/resume.md)
